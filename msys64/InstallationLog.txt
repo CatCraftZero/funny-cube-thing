@@ -1,0 +1,161 @@
+************************************* Invoked: Wed Sep 3 15:27:46 2025
+[0] Arguments: C:\Users\pinto xp\Downloads\msys2-x86_64-20250830.exe
+[3] Operations sanity check succeeded.
+[9] Using metadata cache from "C:/Users/pinto xp/AppData/Local/cache\\qt-installer-framework\\d75f1c19-3379-3717-ae8d-1404b51494a9"
+[9] Found 0 cached items.
+[9] Language: en-Latn-US
+[94] Loaded control script ":/metadata/installer-config/control_js"
+[94] Using control script: ":/metadata/installer-config/control_js"
+[1730] Loading component scripts...
+[5975] OverwriteTargetDirectory : Warning : You have selected an existing, non-empty directory for installation.
+Note that it will be completely wiped on uninstallation of this application.
+It is not advisable to install into this directory as installation might fail.
+Do you want to continue? Yes|No
+[75965] backup  operation: Mkdir
+[75965] 	- arguments: C:/Users/pinto xp/Documents/GitHub/PROJECT-1004/msys64
+[75965] Done
+[75965] perform  operation: Mkdir
+[75965] 	- arguments: C:/Users/pinto xp/Documents/GitHub/PROJECT-1004/msys64
+[75965] Done
+[75965] Preparing the installation...
+[75965] Install size: 1 components
+[75971] Preparing to unpack components...
+[75971] backup com.msys2.root concurrent operation: Extract
+[75971] 	- arguments: installer://com.msys2.root/20250830msys64.7z, C:/Users/pinto xp/Documents/GitHub/PROJECT-1004/msys64
+[75971] Started
+[76128] Unpacking components...
+[76129] perform com.msys2.root concurrent operation: Extract
+[76129] 	- arguments: installer://com.msys2.root/20250830msys64.7z, C:/Users/pinto xp/Documents/GitHub/PROJECT-1004/msys64
+[76129] Started
+[103421] Installing component MSYS2
+[103422] backup com.msys2.root operation: CreateShortcut
+[103422] 	- arguments: C:/Users/pinto xp/Documents/GitHub/PROJECT-1004/msys64/mingw64.exe, C:\Users\pinto xp\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\msys64/MSYS2 MINGW64.lnk, iconPath=C:/Users/pinto xp/Documents/GitHub/PROJECT-1004/msys64/mingw64.exe
+[103422] Done
+[103422] perform com.msys2.root operation: CreateShortcut
+[103422] 	- arguments: C:/Users/pinto xp/Documents/GitHub/PROJECT-1004/msys64/mingw64.exe, C:\Users\pinto xp\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\msys64/MSYS2 MINGW64.lnk
+[103453] Done
+[103453] backup com.msys2.root operation: CreateShortcut
+[103453] 	- arguments: C:/Users/pinto xp/Documents/GitHub/PROJECT-1004/msys64/ucrt64.exe, C:\Users\pinto xp\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\msys64/MSYS2 UCRT64.lnk, iconPath=C:/Users/pinto xp/Documents/GitHub/PROJECT-1004/msys64/ucrt64.exe
+[103453] Done
+[103453] perform com.msys2.root operation: CreateShortcut
+[103453] 	- arguments: C:/Users/pinto xp/Documents/GitHub/PROJECT-1004/msys64/ucrt64.exe, C:\Users\pinto xp\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\msys64/MSYS2 UCRT64.lnk
+[103468] Done
+[103468] backup com.msys2.root operation: CreateShortcut
+[103468] 	- arguments: C:/Users/pinto xp/Documents/GitHub/PROJECT-1004/msys64/clang64.exe, C:\Users\pinto xp\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\msys64/MSYS2 CLANG64.lnk, iconPath=C:/Users/pinto xp/Documents/GitHub/PROJECT-1004/msys64/clang64.exe
+[103469] Done
+[103469] perform com.msys2.root operation: CreateShortcut
+[103469] 	- arguments: C:/Users/pinto xp/Documents/GitHub/PROJECT-1004/msys64/clang64.exe, C:\Users\pinto xp\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\msys64/MSYS2 CLANG64.lnk
+[103483] Done
+[103483] backup com.msys2.root operation: CreateShortcut
+[103483] 	- arguments: C:/Users/pinto xp/Documents/GitHub/PROJECT-1004/msys64/clangarm64.exe, C:\Users\pinto xp\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\msys64/MSYS2 CLANGARM64.lnk, iconPath=C:/Users/pinto xp/Documents/GitHub/PROJECT-1004/msys64/clangarm64.exe
+[103483] Done
+[103483] perform com.msys2.root operation: CreateShortcut
+[103483] 	- arguments: C:/Users/pinto xp/Documents/GitHub/PROJECT-1004/msys64/clangarm64.exe, C:\Users\pinto xp\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\msys64/MSYS2 CLANGARM64.lnk
+[103496] Done
+[103497] backup com.msys2.root operation: CreateShortcut
+[103497] 	- arguments: C:/Users/pinto xp/Documents/GitHub/PROJECT-1004/msys64/msys2.exe, C:\Users\pinto xp\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\msys64/MSYS2 MSYS.lnk, iconPath=C:/Users/pinto xp/Documents/GitHub/PROJECT-1004/msys64/msys2.exe
+[103497] Done
+[103497] perform com.msys2.root operation: CreateShortcut
+[103497] 	- arguments: C:/Users/pinto xp/Documents/GitHub/PROJECT-1004/msys64/msys2.exe, C:\Users\pinto xp\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\msys64/MSYS2 MSYS.lnk
+[103512] Done
+[103512] backup com.msys2.root operation: Execute
+[103513] 	- arguments: C:/Users/pinto xp/Documents/GitHub/PROJECT-1004/msys64\usr\bin\bash.exe, --login, -c, exit
+[103513] Done
+[103513] perform com.msys2.root operation: Execute
+[103513] 	- arguments: C:/Users/pinto xp/Documents/GitHub/PROJECT-1004/msys64\usr\bin\bash.exe, --login, -c, exit
+[103574] C:/Users/pinto xp/Documents/GitHub/PROJECT-1004/msys64\\usr\\bin\\bash.exe" started, arguments: "--login -c exit
+[104107] Copying skeleton files.\nThese files are for the users to personalise their msys2 experience.\n\nThey will never be overwritten nor automatically updated.\n\n
+[104265] './.bashrc' -> '/home/pinto xp/.bashrc'\n
+[104289] './.bash_profile' -> '/home/pinto xp/.bash_profile'\n
+[104309] './.profile' -> '/home/pinto xp/.profile'\n
+[104465] 'C:\\WINDOWS\\system32\\drivers\\etc\\hosts' -> '/etc/hosts'\n
+[104536] 'C:\\WINDOWS\\system32\\drivers\\etc\\protocol' -> '/etc/protocols'\n
+[104596] 'C:\\WINDOWS\\system32\\drivers\\etc\\services' -> '/etc/services'\n
+[104663] 'C:\\WINDOWS\\system32\\drivers\\etc\\networks' -> '/etc/networks'\n
+[107690] ==> Generating pacman master key. This may take some time.\n
+[108500] ==> Updating trust database...\n
+[108708] ==> Appending keys from msys2.gpg...\n
+[109339] ==> Locally signing trusted keys in keyring...\n
+[110036]   -> Locally signed 5 keys.\n
+[110051] ==> Importing owner trust values...\n
+[110107] ==> Disabling revoked keys in keyring...\n
+[110372]   -> Disabled 4 keys.\n
+[110386] ==> Updating trust database...\n
+[120337] Warning: [1;32mMSYS2 is starting for the first time. Executing the initial setup.[1;0m
+gpg: /etc/pacman.d/gnupg/trustdb.gpg: trustdb created
+gpg: no ultimately trusted keys found
+gpg: starting migration from earlier GnuPG versions
+gpg: porting secret keys from '/etc/pacman.d/gnupg/secring.gpg' to gpg-agent
+gpg: migration succeeded
+gpg: Generating pacman keyring master key...
+gpg: directory '/etc/pacman.d/gnupg/openpgp-revocs.d' created
+gpg: revocation certificate stored as '/etc/pacman.d/gnupg/openpgp-revocs.d/03E6EB44785C790FF43184F63D513AA2C836613E.rev'
+gpg: Done
+gpg: marginals needed: 3  completes needed: 1  trust model: pgp
+gpg: depth: 0  valid:   1  signed:   0  trust: 0-, 0q, 0n, 0m, 0f, 1u
+gpg: setting ownertrust to 4
+gpg: setting ownertrust to 4
+gpg: setting ownertrust to 4
+gpg: setting ownertrust to 4
+gpg: setting ownertrust to 4
+gpg: marginals needed: 3  completes needed: 1  trust model: pgp
+gpg: depth: 0  valid:   1  signed:   5  trust: 0-, 0q, 0n, 0m, 0f, 1u
+gpg: depth: 1  valid:   5  signed:   7  trust: 0-, 0q, 0n, 5m, 0f, 0u
+gpg: depth: 2  valid:   4  signed:   2  trust: 4-, 0q, 0n, 0m, 0f, 0u
+gpg: next trustdb check due at 2025-12-16
+gpg: refreshing 1 key from hkps://keyserver.ubuntu.com
+gpg: key F40D263ECA25678A: "Alexey Pavlov (Alexpux) <alexey.pawlow@gmail.com>" not changed
+gpg: Total number processed: 1
+gpg:              unchanged: 1
+gpg: refreshing 1 key from hkps://keyserver.ubuntu.com
+gpg: key 790AE56A1D3CFDDC: "David Macek (MSYS2 master key) <david.macek.0@gmail.com>" not changed
+gpg: Total number processed: 1
+gpg:              unchanged: 1
+gpg: refreshing 1 key from hkps://keyserver.ubuntu.com
+gpg: key DA7EF2ABAEEA755C: "Martell Malone (martell) <martellmalone@gmail.com>" not changed
+gpg: Total number processed: 1
+gpg:              unchanged: 1
+gpg: refreshing 1 key from hkps://keyserver.ubuntu.com
+gpg: key 755B8182ACD22879: "Christoph Reiter (MSYS2 master key) <reiter.christoph@gmail.com>" not changed
+gpg: Total number processed: 1
+gpg:              unchanged: 1
+gpg: refreshing 1 key from hkps://keyserver.ubuntu.com
+gpg: key 9F418C233E652008: "Ignacio Casal Quinteiro <icquinteiro@gmail.com>" not changed
+gpg: Total number processed: 1
+gpg:              unchanged: 1
+gpg: refreshing 1 key from hkps://keyserver.ubuntu.com
+gpg: key BBE514E53E0D0813: "Ray Donnelly (MSYS2 Developer - master key) <mingw.android@gmail.com>" not changed
+gpg: Total number processed: 1
+gpg:              unchanged: 1
+gpg: refreshing 1 key from hkps://keyserver.ubuntu.com
+gpg: key 5F92EFC1A47D45A1: "Alexey Pavlov (Alexpux) <alexpux@gmail.com>" not changed
+gpg: Total number processed: 1
+gpg:              unchanged: 1
+gpg: refreshing 1 key from hkps://keyserver.ubuntu.com
+gpg: key 974C8BE49078F532: "David Macek <david.macek.0@gmail.com>" not changed
+gpg: Total number processed: 1
+gpg:              unchanged: 1
+gpg: refreshing 1 key from hkps://keyserver.ubuntu.com
+gpg: key FA11531AA0AA7F57: "Christoph Reiter (MSYS2 development key) <reiter.christoph@gmail.com>" not changed
+gpg: Total number processed: 1
+gpg:              unchanged: 1
+gpg: refreshing 1 key from hkps://keyserver.ubuntu.com
+gpg: key 794DCF97F93FC717: "Martell Malone (martell) <me@martellmalone.com>" not changed
+gpg: Total number processed: 1
+gpg:              unchanged: 1
+gpg: refreshing 1 key from hkps://keyserver.ubuntu.com
+gpg: key D595C9AB2C51581E: "Martell Malone (MSYS2 Developer) <martellmalone@gmail.com>" not changed
+gpg: Total number processed: 1
+gpg:              unchanged: 1
+gpg: refreshing 1 key from hkps://keyserver.ubuntu.com
+gpg: key 4DF3B7664CA56930: "Ray Donnelly (MSYS2 Developer) <mingw.android@gmail.com>" not changed
+gpg: Total number processed: 1
+gpg:              unchanged: 1
+[1;32mInitial setup complete. MSYS2 is now ready to use.[1;0m
+
+[120337] Done
+[120342] Writing maintenance tool: "C:/Users/pinto xp/Documents/GitHub/PROJECT-1004/msys64/uninstall.exe.new"
+[120342] Writing maintenance tool.
+[120420] Wrote permissions for maintenance tool.
+[120467] Maintenance tool hard restart: false.
+[120469] Installation finished!

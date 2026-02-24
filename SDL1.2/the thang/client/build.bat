@@ -1,0 +1,2 @@
+gcc main.c -o start.exe -L./../enet -I./../enet -lenet -L./../enet/include -I./../enet/include -L./../include -I./../include -lws2_32 -lwinmm -lmingw32 -lopengl32 -lglu32 -lSDLmain -lSDL -mconsole
+::             .\build.bat                        <- to manually build (in terminal)
